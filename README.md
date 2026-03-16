@@ -1,23 +1,95 @@
-HEAD
-# React + Vite
+# Job Application Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and modern dashboard built with **React** to help track job applications, interviews, and application status during the job search process.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Job Application Tracker helps job seekers organize and manage their job applications in one place.
+Users can add applications, track their status, upload resumes, and store cover letters for quick access.
 
-## React Compiler
+This project focuses on building a **clean dashboard UI**, reusable components, and a responsive layout using React.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Features
 
-Note: This will impact Vite dev & build performances.
+* Add and track job applications
+* View applications in a dashboard layout
+* Filter applications by status
+* Search applications by company or role
+* Edit or delete applications
+* Upload and manage resume files
+* Store reusable cover letters
+* Collapsible sidebar navigation
+* Responsive design
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* React Router
+* Vite
+* CSS
+* Lucide Icons
 
-# job-application-tracker
-A React dashboard to track job applications, interviews, and offers.
-624178fe4c6d2c25589047ae777c34141edb216e
+## Project Structure
+
+```
+src
+ ├── components
+ │    ├── Sidebar
+ │    ├── Header
+ │    └── NavItem
+ ├── pages
+ │    ├── Home
+ │    ├── Dashboard
+ │    ├── Application
+ │    ├── ResumeSection
+ │    └── CoverLetterSection
+ ├── layout
+ │    └── MainLayout
+ └── App.jsx
+```
+
+## Installation
+
+Clone the repository:
+
+```
+git clone https://github.com/swathigagv/job-application-tracker.git
+```
+
+Navigate to the project folder:
+
+```
+cd job-application-tracker
+```
+
+Install dependencies:
+
+```
+npm install
+```
+
+Run the development server:
+
+```
+npm run dev
+```
+
+Open in browser:
+
+```
+http://localhost:5173
+```
+
+## Future Improvements
+
+* Add backend API for storing applications
+* User authentication
+* Application reminders
+* Cloud resume storage
+* Dark mode support
+* Data analytics for job search progress
+
+## Author
+
+Swathiga G V
+Frontend Developer
