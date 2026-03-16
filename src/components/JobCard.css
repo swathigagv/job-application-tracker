@@ -1,0 +1,86 @@
+.job-card {
+  transition: var(--transition);
+}
+
+.job-card:hover {
+  transform: translateY(-2px);
+}
+
+.job-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.job-company {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.job-position {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.job-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.job-detail {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.job-detail svg {
+  color: var(--text-secondary);
+}
+
+.job-notes {
+  background-color: var(--background-color);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+
+.job-notes p {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.job-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.job-actions .btn {
+  flex: 1;
+  justify-content: center;
+}
+
+.status-applied { color:#2563eb; }
+.status-interview { color:#d97706; }
+.status-rejected { color:#dc2626; }
+
+@media (max-width: 600px) {
+  .job-card-header {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .job-actions .btn {
+    flex: none;
+  }
+}
