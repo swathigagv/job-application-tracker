@@ -79,6 +79,29 @@ Open in browser:
 ```
 http://localhost:5173
 ```
+## Screenshots
+
+## 📸 Screenshots
+
+<p align="center">
+  <b>Home</b><br>
+  <img src="./screenshot/Home.png" width="70%" />
+</p>
+
+<p align="center">
+  <b>Job Listings</b><br>
+  <img src="./screenshot/Application.png" width="70%" />
+</p>
+
+<p align="center">
+  <b>Resume section</b><br>
+  <img src="./screenshot/Resumepage.png" width="70%" />
+</p>
+
+<p align="center">
+  <b>Coverletter section</b><br>
+  <img src="./screenshot/Coverletter.png" width="70%" />
+</p>
 
 ## Future Improvements
 
